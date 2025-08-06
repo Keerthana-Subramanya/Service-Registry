@@ -1,11 +1,9 @@
 FROM openjdk:11
- 
- 
- 
-COPY target/*.jar serviceregistry.jar
 
-ENTRYPOINT ["java", "-jar", "serviceregistry.jar"]
-
+COPY target/Service-Registry-0.0.1-SNAPSHOT.jar Service-Registry.jar
 
 EXPOSE 8761
+
+ENTRYPOINT ["java", "-jar", "Service-Registry.jar"]
+
 
